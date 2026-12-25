@@ -49,7 +49,7 @@ function head(p, assets) {
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(p.title)}</title>
 <meta name="description" content="${esc(p.description)}">
-${p.noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${canonical}">`}
+${p.path === '/' ? `<meta name="google-site-verification" content="${site.googleVerification}">\n` : ''}${p.noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${canonical}">`}
 <meta name="theme-color" content="#F5F1EA">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Cleanic">
