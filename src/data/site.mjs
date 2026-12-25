@@ -16,8 +16,7 @@ export const site = {
   ],
   social: [
     { name: 'Instagram', url: 'https://www.instagram.com/the_cleanic23' },
-    { name: 'Facebook', url: 'https://www.facebook.com/the.cleanic.2023' },
-    { name: 'TikTok', url: 'https://www.tiktok.com/@thecleanicnz5' },
+    { name: 'Facebook', url: 'https://www.facebook.com/profile.php?id=61597688595729' },
   ],
   payment: ['Visa', 'Mastercard', 'American Express'],
   // Forms are sent to Web3Forms, which emails each submission to the address the
