@@ -8,6 +8,8 @@ export const site = {
   name: 'The Cleanic',
   url: 'https://thecleanic.co.nz',
   area: 'Auckland',
+  // Proves ownership to Google Search Console. Keep it, or the verification lapses.
+  googleVerification: 'hdhGuGLKw5GrM-EDX792zp5FaAjyjea7bZkeJyXWFNE',
   phone: { display: '022 379 1794', tel: '+64223791794', schema: '+64 22 379 1794' },
   email: 'info@thecleanic.co.nz',
   hours: [
