@@ -55,8 +55,7 @@ These were left out or kept conservative because the old site's claims could not
 - **Airbnb service:** bed linen changes and towels are shown. A **linen service** (fresh, washed and pressed linen supplied; used linen laundered via the owner's laundry partner) and **single-use guest toiletries** were confirmed by the owner in October 2026 and are offered as add-ons, priced with the quote (`addOns` in `src/data/pricing.mjs`). Final inspections, key/lock handling and same-day turnovers are **not** claimed.
 - **Removed claims:** 24/7 availability, flood extraction, biohazard cleanup, water blasting, laundry pickup/delivery, 48-hour and deposit-return guarantees, safety certifications, secure payment portal, insurance, and eco-friendly products (in marketing copy).
 - **Terms & conditions:** kept word for word from the original site. They still say products are "eco-friendly unless specified otherwise" and describe The Cleanic as "a registered business in New Zealand" — please confirm or edit.
-- **Phone number:** the old site used 021 175 9393; 022 154 2994 also appeared once, but its link dialled 021 175 9393. Both have been replaced by 021 0260 6025 (confirmed by the owner, October 2026).
-- **Phone number (26 December 2026):** the owner replaced it with 022 379 1794, now the only number on the site.
+- **Phone number:** 022 379 1794 is the only business number (owner, 26 December 2026). Earlier numbers are retired; do not add them back.
 - **Company history:** the old About page said founded 2018 and nationwide (Auckland, Wellington, Christchurch, Hamilton); other pages said Auckland only. History has been removed and the site now says Auckland only.
 - **Testimonials:** the four old homepage quotes are not shown until their source is confirmed. Genuine Google or Airbnb reviews can be added with a link to the source.
 - **Promotion:** the 20% first-clean popup has been removed.
