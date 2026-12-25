@@ -11,7 +11,7 @@ export const films = {
       "03 Clean — Kitchen and bathrooms cleaned and sanitised, surfaces wiped, floors done.",
       "03 Clean — Every room, the same way, every time.",
       "04 Guest-ready — The property is presented and ready for the next arrival.",
-      "Guest-ready between every stay. Request a quote online or call 021 0260 6025."
+      "Guest-ready between every stay. Request a quote online or call 022 379 1794."
     ],
     "photos": [
       "https://unsplash.com/photos/white-bed-linen-near-white-wooden-door-wH2aFGo-Rt0",
@@ -31,7 +31,7 @@ export const films = {
       "Bathrooms: Toilet, basin, shower and tiles sanitised; Mirrors and fixtures wiped; Fresh towels set out.",
       "Kitchen: Benches and splashbacks wiped down; Sink and appliances cleaned; Rubbish removed.",
       "Living & dining: Surfaces and furniture wiped; Floors vacuumed and mopped; The space reset for arrival.",
-      "Airbnb turnovers from $120 per clean. Request a quote online or call 021 0260 6025."
+      "Airbnb turnovers from $120 per clean. Request a quote online or call 022 379 1794."
     ],
     "photos": [
       "https://unsplash.com/photos/white-and-brown-floral-bed-linen-EAri64dQlF4",
@@ -50,7 +50,7 @@ export const films = {
       "In between, the property is reset.",
       "Bathrooms. Kitchen. Beds. Floors.",
       "Ready for the next arrival.",
-      "Airbnb & short-stay cleaning in Auckland. Request a quote online or call 021 0260 6025."
+      "Airbnb & short-stay cleaning in Auckland. Request a quote online or call 022 379 1794."
     ],
     "photos": [
       "https://unsplash.com/photos/a-living-room-with-a-couch-a-table-and-chairs-vYlmRFIsCIk",
@@ -69,7 +69,7 @@ export const films = {
       "01 Tell us about the property — Property type, suburb, bedrooms and bathrooms.",
       "02 Choose the service — Turnovers, regular cleans, deep cleans and more — and when you need it.",
       "03 We get back to you — With a price, or any questions, and a time that suits you.",
-      "Tell us about your property. Request a quote online or call 021 0260 6025."
+      "Tell us about your property. Request a quote online or call 022 379 1794."
     ],
     "photos": [
       "https://unsplash.com/photos/a-room-with-a-door-and-a-plant-in-it-wKrfpXTN07Q",

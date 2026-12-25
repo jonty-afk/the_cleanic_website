@@ -311,7 +311,7 @@
         // fall back to a normal form post, which lands on /thank-you.
         if (err instanceof TypeError && !form.dataset.fallback) { form.dataset.fallback = '1'; form.submit(); return; }
         formError.innerHTML = '<span></span>';
-        formError.firstChild.textContent = 'Sorry — your request didn’t send. Please try again, or call us on 021 0260 6025.';
+        formError.firstChild.textContent = 'Sorry — your request didn’t send. Please try again, or call us on 022 379 1794.';
         formError.hidden = false;
       } finally {
         submit.disabled = false;
